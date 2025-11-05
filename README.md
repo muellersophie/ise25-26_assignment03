@@ -1,5 +1,24 @@
 # CampusCoffee (WS 25/26)
 
+sophie@DESKTOP-S8PHISC:~/uni/ise/ise25-26_assignment03$ curl http://localhost:8080/api/pos
+[{"id":1,"createdAt":"2025-11-05T22:47:54.601301","updatedAt":"2025-11-05T22:47:54.601301","name":"THIS STRING BREAKS THE TEST","description":"Great waffles","type":"CAFE","campus"
+:"ALTSTADT","street":"Hauptstraße","houseNumber":"90","postalCode":69117,"city":"Heidelberg"},{"id":2,"createdAt":"2025-11-05T22:47:54.656322","updatedAt":"2025-11-05T22:47:54.6563
+22","name":"Bäcker Görtz ","description":"Walking distance to lecture hall","type":"BAKERY","campus":"INF","street":"Berliner Str.","houseNumber":"43","postalCode":69120,"city":"He
+idelberg"},{"id":3,"createdAt":"2025-11-05T22:47:54.66866","updatedAt":"2025-11-05T22:47:54.66866","name":"Café Botanik","description":"Outdoor seating available","type":"CAFETERIA
+","campus":"INF","street":"Im Neuenheimer Feld","houseNumber":"304","postalCode":69120,"city":"Heidelberg"},{"id":4,"createdAt":"2025-11-05T22:47:54.681628","updatedAt":"2025-11-05
+T22:47:54.681628","name":"New Vending Machine","description":"Use only in case of emergencies","type":"VENDING_MACHINE","campus":"BERGHEIM","street":"Teststraße","houseNumber":"99a
+sophie@DESKTOP-S8PHISC:~/uni/ise/ise25-26_assignment03$ curl --header "Content-Type: application/json" --request POST --data '{"name":"Bäckerei Kohlmann GmbH","description":"Fresh
+cake and great coffee","type":"CAFE","campus":"INF","street":"Im Neuenheimer Feld","houseNumber":"370","postalCode":69120,"city":"Heidelberg"}' http://localhost:8080/api/pos       
+{"id":5,"createdAt":"2025-11-05T22:58:28.96497589","updatedAt":"2025-11-05T22:58:28.96497589","name":"Bäckerei Kohlmann GmbH","description":"Fresh cake and great coffee","type":"CA
+FE","campus":"INF","street":"Im Neuenheimer Feld","houseNumber":"370","postalCode":69120,"city":"Heidelberg"}sophie@DESKTOP-S8PHISC:~/uni/ise/ise25-26_assignment03$ curl http://loc
+alhost:8080/api/pos/1 5
+{"id":1,"createdAt":"2025-11-05T22:47:54.601301","updatedAt":"2025-11-05T22:47:54.601301","name":"THIS STRING BREAKS THE TEST","description":"Great waffles","type":"CAFE","campus":
+"ALTSTADT","street":"Hauptstraße","houseNumber":"90","postalCode":69117,"city":"Heidelberg"}^C
+sophie@DESKTOP-S8PHISC:~/uni/ise/ise25-26_assignment03$ curl http://localhost:8080/api/pos/5
+{"id":5,"createdAt":"2025-11-05T22:58:28.964976","updatedAt":"2025-11-05T22:58:28.964976","name":"Bäckerei Kohlmann GmbH","description":"Fresh cake and great coffee","type":"CAFE",
+"campus":"INF","street":"Im Neuenheimer Feld","houseNumber":"370","postalCode":69120,"city":"Heidelberg"}sophie@DESKTOP-S8PHISC:~/uni/ise/ise25-26_assignment03$
+
+
 ## Prerequisites
 
 * Install [Docker Desktop](https://www.docker.com/products/docker-desktop/) or a compatible open-source alternative such as [Rancher Desktop](https://rancherdesktop.io/).
