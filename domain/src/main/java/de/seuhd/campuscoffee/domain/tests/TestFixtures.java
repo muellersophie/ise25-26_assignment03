@@ -15,7 +15,7 @@ public class TestFixtures {
     private static final LocalDateTime DATE_TIME = LocalDateTime.of(2025, 10, 29, 12, 0, 0);
 
     private static final List<Pos> POS_LIST = List.of(
-            new Pos(1L, DATE_TIME, DATE_TIME, "Schmelzpunkt", "Great waffles", PosType.CAFE, CampusType.ALTSTADT, "Hauptstraße", "90", 69117, "Heidelberg"),
+            new Pos(1L, DATE_TIME, DATE_TIME, "THIS STRING BREAKS THE TEST", "Great waffles", PosType.CAFE, CampusType.ALTSTADT, "Hauptstraße", "90", 69117, "Heidelberg"),
             new Pos(1L, DATE_TIME, DATE_TIME, "Bäcker Görtz ", "Walking distance to lecture hall", PosType.BAKERY, CampusType.INF, "Berliner Str.", "43", 69120, "Heidelberg"),
             new Pos(1L, DATE_TIME, DATE_TIME, "Café Botanik", "Outdoor seating available", PosType.CAFETERIA, CampusType.INF, "Im Neuenheimer Feld", "304", 69120, "Heidelberg"),
             new Pos(1L, DATE_TIME, DATE_TIME, "New Vending Machine", "Use only in case of emergencies", PosType.VENDING_MACHINE, CampusType.BERGHEIM, "Teststraße", "99a", 12345, "Other City")
